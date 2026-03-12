@@ -1,11 +1,11 @@
 {
-  "name": "ai-meta-mcp-server",
+  "name": "@iflow-mcp/alxspiker-ai-meta-mcp-server",
   "version": "1.0.0",
   "description": "A dynamic MCP server that allows AI to create and execute custom tools through a meta-function architecture",
   "type": "module",
   "main": "build/index.js",
   "bin": {
-    "ai-meta-mcp-server": "./build/index.js"
+    "iflow-mcp-alxspiker-ai-meta-mcp-server": "./build/index.js"
   },
   "scripts": {
     "build": "tsc",
